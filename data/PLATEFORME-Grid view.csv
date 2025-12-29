@@ -1,0 +1,21 @@
+﻿Platf_Nom,Fournisseur,TypePlateforme,Gratuit,BusinessMod,GenereDOI,Versioning,PermetPeerReview,IndiqLicence,RemarquesPlat,CollaboTpsReel,MaD_PLATEFORME,MaDISPO_CODE
+LocalPubMed,,,,,,,,,,,"2, 4, 8, 9","8,9,15,43,62,89"
+Zenodo,CERN,Plateforme de dépôt (institutionnelle).,checked,"OpenAccess
+",checked,checked,,checked,"Héberge le code source. DOI, garantit accès à long terme. Versioning possible. Reconnu par revues scientifiques, pour DMP...",,1,"16,21,26,29,39,66,68,70,87"
+GitHub (Plateforme de développement),Microsoft,Plateforme de développement,checked,Freemium,,,,checked,"Plateforme de développement : collaborer, versionner, corriger. Pas fait pour installer packages.",checked,"3, 9","9,12,13,14,19,20,22,23,24,25,27,28,31,32,33,34,35,41,42,45,47,49,51,52,57,61,64,65,67,69,71,74,77,78,79,80,81,82,83,84,85,86,88,90,91,93,50"
+Site dédié au logiciel (propriétaire),,,,,,,,,Exemple : https://www.kubios.com/,,,18
+Site dédié au logiciel (open source),,,checked,,,,,,Exemple: EEGLAB,,,17
+GitLab (Plateforme de développement),,Plateforme de développement,checked,,,,,,,,,30
+Anaconda (Distribution de packages),,"Plateforme de distribution de packages (R, C++, python, etc.)",checked,,,,,,"publication et distribution de packages PYTHON, C++, R... (version stable après développement)  Tout le monde peut facilement installer. Code testé et validé.",,,36
+PyPi (Distribution de packages Py),,Plateforme de distribution (packages Python),checked,,,,,,publication et distribution de packages PYTHON. (version stable après développement) . Tout le monde peut facilement installer.  Tests et validation.,,,38
+CRAN (Distribution de packages R),,Plateforme de distribution (packages R),checked,,,,,,publication et distribution de packages R. (version stable après développement) .Tout le monde peut facilement installer.  Tests et validation,,,37
+BIOCONDUCTOR (Distribution de packages & Archivage FAIR),,"2 aspects: Archivage FAIR avec miroir possible sur GitHub et Plateforme de distribution de packages, spécialisée en biologie, exigences de qualité et de releases réguliers) ",checked,,,,,,Ex: BioConductor (génomique),,,40
+Sage Journals (Publisher d'Open Access) https://journals.sagepub.com,,,,,,,,,,,,
+Site d'une université,,,checked,,,,,,,,,53
+BitBucket (Plateforme de développement),,Plateforme de développement,,,,,,,,,,54
+Disponible en contactant l'auteur,,,,,,,,,,,,"55,72"
+CPAN (Distribution de packages Perl),,Plateforme de distribution de packages,,,,,,,"Beaucoup de possibilités: on peut indiquer les dépendances, rétro-dépendances, issues...",,,56
+ComplexComputation.org (Laboratoire de recherche logicielle d'université Iowa),,Labo de recherche. Pas pérenne. Tenu par un chercheur de l'université. Accès sur enregistrement. Certains logiciels ont une licence gratuite mais révocable. Flou,,,,,,,,,,58
+Hébergement sur Google.sites/Google.drive,,,checked,,,,,,,,,"59,75"
+Site de la revue/du publisher,,Revues qui hébergent aussi les données (p.x. Aha Journals),,,,,,,,,,"60,48,73"
+Pas disponible (bien qu'annoncé comme tel),,,,,,,,,,,,63
